@@ -25,7 +25,6 @@
 
 ## Tomas
 #### Did
-- Connecting front-end to back-end and debugging issues: 5 hours
 - Minor refactoring: 20 minutes
 #### Will Do
 - Connecting back-end to courses, degrees, and schedule pages: 7 hours
