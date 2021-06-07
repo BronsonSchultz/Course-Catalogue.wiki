@@ -1,10 +1,9 @@
 ## Interaction Diagram (Sequence)
-Sequence diagram: https://git.cs.usask.ca/tmg935/370project/blob/master/Milestone_6/sequenceDiagram.jpeg
+[Sequence diagram](https://github.com/BronsonSchultz/Course-Catalogue/blob/master/Development_Process/sequenceDiagram.jpeg)
 
-## Implementation and Tests
-Implementation: https://git.cs.usask.ca/tmg935/370project/tree/master/Milestone_6
+[Hello World Implementation](https://git.cs.usask.ca/tmg935/370project/tree/master/Milestone_6)
 
-readme (for tests): https://git.cs.usask.ca/tmg935/370project/blob/master/README.md
+See the Milestone 6 details in the README for a summary
 
 ## Action Plan
 
