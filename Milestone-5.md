@@ -1,12 +1,5 @@
 # Design Storyboards
-[Storyboard 1](https://git.cs.usask.ca/tmg935/370project/blob/master/Milestone_5/storyboard1.jpg)  
-[Storyboard 2](https://git.cs.usask.ca/tmg935/370project/blob/master/Milestone_5/storyboard2.jpg)  
-[Storyboard 3](https://git.cs.usask.ca/tmg935/370project/blob/master/Milestone_5/storyboard3.jpg)  
-[Storyboard 4](https://git.cs.usask.ca/tmg935/370project/blob/master/Milestone_5/storyboard4.jpg)  
-[Storyboard 5](https://git.cs.usask.ca/tmg935/370project/blob/master/Milestone_5/storyboard5.jpg)  
-[Storyboard 6](https://git.cs.usask.ca/tmg935/370project/blob/master/Milestone_5/storyboard6.jpg)  
-[Storyboard 7](https://git.cs.usask.ca/tmg935/370project/blob/master/Milestone_5/storyboard7.jpg)  
-[Storyboard 8](https://git.cs.usask.ca/tmg935/370project/blob/master/Milestone_5/storyboard8.jpg)  
+[Storyboards](https://github.com/BronsonSchultz/Course-Catalogue/tree/master/Development_Process/storyboards)
 
 # System Architecture
 Use a UML component diagram
@@ -17,7 +10,7 @@ Use a UML component diagram
 *  Deployment nodes (devices or execution environments)
 *  Epics annotated
 
-[Software Architecture Diagram](https://git.cs.usask.ca/tmg935/370project/blob/master/370_Software_Architecture.png)
+[Software Architecture Diagram](https://github.com/BronsonSchultz/Course-Catalogue/blob/master/Development_Process/370_Software_Architecture.png)
 # Action Plan
 Who did what:
 * All members contributed to the design of the storyboards, created designs separately then came together to combine ideas and make final versions
