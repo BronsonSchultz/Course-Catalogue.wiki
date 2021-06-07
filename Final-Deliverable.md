@@ -4,9 +4,11 @@ at the UofS by making a service that was more approachable than the current
 registration system.
 
 ## Architecture
-* [Domain Diagram](https://git.cs.usask.ca/tmg935/370project/-/blob/master/DomainModel.png), [Interaction Diagram](https://git.cs.usask.ca/tmg935/370project/blob/master/Milestone_6/sequenceDiagram.jpeg), [Database Schema](https://git.cs.usask.ca/tmg935/370project/-/wikis/Milestone-4#database-schema)
+* [Domain Diagram](https://github.com/BronsonSchultz/Course-Catalogue/blob/master/Development_Process/DomainModel.png)
+* [Interaction Diagram](https://github.com/BronsonSchultz/Course-Catalogue/blob/master/Development_Process/sequenceDiagram.jpeg)  
+* [Database Schema](https://github.com/BronsonSchultz/Course-Catalogue/wiki/Milestone-4#Database-schema)
 
-## Personas and Epics can be found [here](https://git.cs.usask.ca/tmg935/370project/-/wikis/Milestone-3)
+## Personas and Epics can be found [here](https://github.com/BronsonSchultz/Course-Catalogue/wiki/Milestone-3)
 
 ## User Stories Implemented
 - As Alan Admin, I need a database to hold all of the classes and programs, so that the information is accessible for the rest of the application.
@@ -26,16 +28,16 @@ so I know what other courses to take.
 
 
 
-## QA plan [here](https://git.cs.usask.ca/tmg935/370project/-/wikis/Milestone-7)
+## QA plan [here](https://github.com/BronsonSchultz/Course-Catalogue/wiki/Milestone-7)
 
 ## Project Board
-[Here](https://git.cs.usask.ca/tmg935/370project/-/boards)
+[Here](https://github.com/BronsonSchultz/Course-Catalogue/projects/1)
 
 ## Source Code
-[Here](https://git.cs.usask.ca/tmg935/370project/-/tree/master/webServer)
+[Here](https://github.com/BronsonSchultz/Course-Catalogue/tree/master/webServer)
 
 ## Readme
-[Here](https://git.cs.usask.ca/tmg935/370project/-/blob/master/README.md)
+[Here](https://github.com/BronsonSchultz/Course-Catalogue/blob/master/README.md)
 
 ## Acceptance Tests Results
 
