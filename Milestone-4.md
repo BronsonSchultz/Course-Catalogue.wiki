@@ -1,7 +1,7 @@
 # Define the domain model
 *Use UML Class Diagram notation*  
 
-[Domain Model png](https://github.com/BronsonSchultz/Course-Catalogue/blob/master/Development_Process/DomainModel.png)  
+[Domain Model](https://github.com/BronsonSchultz/Course-Catalogue/blob/master/Development_Process/DomainModel.png)  
 
 # Glossary
 *Define terminology for your domain*
