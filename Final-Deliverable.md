@@ -56,5 +56,5 @@ so I know what other courses to take.
 - classes don’t appear under the wrong header
 
 ### For Saving Courses
-- courses that are saved do trully get saved in the database
-- these saved courses 
+- courses that are saved do truly get saved in the database
+- these saved courses can be viewed and cleared at anytime
