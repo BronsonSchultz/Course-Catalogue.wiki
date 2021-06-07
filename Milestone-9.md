@@ -1,5 +1,4 @@
-### Our Inspection Reports
-[Here](https://git.cs.usask.ca/tmg935/370project/-/tree/master/Milestone_9)
+[Our Inspection Reports](https://github.com/BronsonSchultz/Course-Catalogue/tree/master/Development_Process/Code%20Inspections)
 
 ### Folders/Files to inspect
 __java/webApp (4)__
