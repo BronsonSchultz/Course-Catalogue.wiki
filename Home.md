@@ -19,4 +19,4 @@ from brainstorming to narrowing the scope to implementing a final product
 
 Implementation of the website was done by me, Bronson Schultz  
 Implementation of the Database was done by Chandra Lyons  
-Project design documents were created by Bronson Schultz, Chandra Lyons, Tomas Johnsgaard and Larson paul  
+Project design documents were created by Bronson Schultz, Chandra Lyons, Tomas Johnsgaard and Larson Paul  
